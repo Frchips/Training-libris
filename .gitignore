@@ -1,0 +1,51 @@
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office lock files
+~$*
+*.tmp
+*.bak
+*.orig
+
+# LCEDA local caches / backups
+*.log
+*_backup/
+
+# Keil MDK / uVision build artifacts & user configs
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.axf
+*.elf
+*.map
+*.lst
+*.htm
+*.iex
+*.sct
+*.build_log.htm
+*.hex
+*.bin
+*.out
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.uvgui.*
+JLinkLog.txt
+JLinkSettings.ini
+*.jlink
+
+# Python / IDE
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.code-workspace
+*.swp
