@@ -12,6 +12,7 @@ desktop.ini
 # LCEDA local caches / backups
 *.log
 *_backup/
+03_edaproject/0819f05c4eef4c71ace90d822a990e87
 
 # Keil MDK / uVision build artifacts & user configs
 Objects/
